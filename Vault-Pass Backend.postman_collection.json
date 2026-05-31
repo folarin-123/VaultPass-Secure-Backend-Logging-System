@@ -1,0 +1,623 @@
+{
+  "info": {
+    "_postman_id": "53c367f8-175b-4cf9-9f57-1f6473881671",
+    "name": "Vault-Pass Backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54521340",
+    "_collection_link": "https://go.postman.co/collection/54521340-53c367f8-175b-4cf9-9f57-1f6473881671?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Public route",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/public/message",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "public",
+            "message"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Public route",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/api/public/message",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "public",
+                "message"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "34"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"22-nXdE2ZJfRbmU50EXJ+2PoXW/iZA\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 30 May 2026 19:31:16 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"This route is public\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"fullName\": \"Folarin Ololade\",\r\n  \"email\": \"sammykamsil021@gmail.com\",\r\n  \"password\": \"Ola123\",\r\n  \"role\": \"user\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/auth/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "register"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "register user",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"fullName\": \"Folarin Ololade\",\r\n  \"email\": \"sammykamsil021@gmail.com\",\r\n  \"password\": \"Ola123\",\r\n  \"role\": \"user\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "405"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"195-ET5/h2B3Lv0aEVR5odlnnGUlQ38\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 30 May 2026 19:33:18 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWIzYjdlOWQ5NTgzZGJjZjQ4YWE2MiIsImlhdCI6MTc4MDE2OTU5OCwiZXhwIjoxNzgwMTczMTk4fQ.S8KPFawCt8qBB9MGt9PPuIGIt5GwFoL9fuK0PUQ6sag\",\n    \"user\": {\n        \"fullName\": \"Folarin Ololade\",\n        \"email\": \"sammykamsil021@gmail.com\",\n        \"role\": \"user\",\n        \"failedLoginAttempts\": 0,\n        \"_id\": \"6a1b3b7e9d9583dbcf48aa62\",\n        \"createdAt\": \"2026-05-30T19:33:18.141Z\",\n        \"updatedAt\": \"2026-05-30T19:33:18.141Z\"\n    }\n}"
+        },
+        {
+          "name": "register admin",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"fullName\": \"Samuel Ayo\",\r\n  \"email\": \"samloal0781@gmail.com\",\r\n  \"password\": \"Ola123\",\r\n  \"role\": \"admin\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "398"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"18e-2cbaMNEPCPO2vTo8pLvYOZ2beKs\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 30 May 2026 19:39:20 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWIzY2U4OWQ5NTgzZGJjZjQ4YWE2OSIsImlhdCI6MTc4MDE2OTk2MCwiZXhwIjoxNzgwMTczNTYwfQ.W2itWOzg2v03GWznD2Nu1zq4Iqm5MoE4ZT2Cc3eVSpM\",\n    \"user\": {\n        \"fullName\": \"Samuel Ayo\",\n        \"email\": \"samloal0781@gmail.com\",\n        \"role\": \"admin\",\n        \"failedLoginAttempts\": 0,\n        \"_id\": \"6a1b3ce89d9583dbcf48aa69\",\n        \"createdAt\": \"2026-05-30T19:39:20.667Z\",\n        \"updatedAt\": \"2026-05-30T19:39:20.667Z\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n \"email\": \"sammykamsil021@gmail.com\",\r\n  \"password\": \"Ola123\"\r\n \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Login",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n \"email\": \"sammykamsil021@gmail.com\",\r\n  \"password\": \"Ola123\"\r\n \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "442"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1ba-ckB+SSREm6YEQHFZa4rwUrzMJ/g\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 30 May 2026 19:35:12 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWIzYjdlOWQ5NTgzZGJjZjQ4YWE2MiIsImlhdCI6MTc4MDE2OTcxMiwiZXhwIjoxNzgwMTczMzEyfQ.h5wjFRtxSlnlnBDTSLk-yIYyF71xM7sckhKuUKmqbd0\",\n    \"user\": {\n        \"_id\": \"6a1b3b7e9d9583dbcf48aa62\",\n        \"fullName\": \"Folarin Ololade\",\n        \"email\": \"sammykamsil021@gmail.com\",\n        \"role\": \"user\",\n        \"failedLoginAttempts\": 0,\n        \"createdAt\": \"2026-05-30T19:33:18.141Z\",\n        \"updatedAt\": \"2026-05-30T19:35:12.352Z\",\n        \"lastFailedAt\": null,\n        \"lockUntil\": null\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Profile",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWIzYjdlOWQ5NTgzZGJjZjQ4YWE2MiIsImlhdCI6MTc4MDE2OTcxMiwiZXhwIjoxNzgwMTczMzEyfQ.h5wjFRtxSlnlnBDTSLk-yIYyF71xM7sckhKuUKmqbd0",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/user/profile",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "user",
+            "profile"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get Profile",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/api/user/profile",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "user",
+                "profile"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "260"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"104-JfWx0347CHqEJ8QV8kds5V9UBJk\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 30 May 2026 19:37:09 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"user\": {\n        \"_id\": \"6a1b3b7e9d9583dbcf48aa62\",\n        \"fullName\": \"Folarin Ololade\",\n        \"email\": \"sammykamsil021@gmail.com\",\n        \"role\": \"user\",\n        \"failedLoginAttempts\": 0,\n        \"createdAt\": \"2026-05-30T19:33:18.141Z\",\n        \"updatedAt\": \"2026-05-30T19:35:12.352Z\",\n        \"lastFailedAt\": null,\n        \"lockUntil\": null\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Mod Report",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Mod Report",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/api/moderator/reports",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "moderator",
+                "reports"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "270"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"10e-l93P0JvSm5EZzZAj3xlvN4X6c0Y\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 30 May 2026 19:48:05 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Access granted to moderator reports.\",\n    \"user\": {\n        \"_id\": \"6a1b3e1c9d9583dbcf48aa70\",\n        \"fullName\": \"Shugbemi Ajao\",\n        \"email\": \"dreuuyoma@gmail.com\",\n        \"role\": \"moderator\",\n        \"failedLoginAttempts\": 0,\n        \"createdAt\": \"2026-05-30T19:44:28.721Z\",\n        \"updatedAt\": \"2026-05-30T19:44:28.721Z\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Delete User",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Delete User",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/api/admin/user/6a1b3f5e9d9583dbcf48aa74",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "admin",
+                "user",
+                "6a1b3f5e9d9583dbcf48aa74"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "40"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"28-iS+XjorDKSLBZobM1Oen1Mvryto\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 30 May 2026 19:51:20 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"User deleted successfully.\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Promote User",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Promote User",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/api/admin/promote/6a1ba2d19d9583dbcf48aa81",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "admin",
+                "promote",
+                "6a1ba2d19d9583dbcf48aa81"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "257"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"101-1SRswYoHUaghTXPuyNKCezGMDz8\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 31 May 2026 02:54:32 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"User promoted to moderator.\",\n    \"user\": {\n        \"_id\": \"6a1ba2d19d9583dbcf48aa81\",\n        \"fullName\": \"kola Oluyire\",\n        \"email\": \"babbala@gmai.com\",\n        \"role\": \"moderator\",\n        \"failedLoginAttempts\": 0,\n        \"createdAt\": \"2026-05-31T02:54:09.356Z\",\n        \"updatedAt\": \"2026-05-31T02:54:32.620Z\"\n    }\n}"
+        }
+      ]
+    }
+  ]
+}
